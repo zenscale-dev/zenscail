@@ -8,8 +8,12 @@ function need(name: string): string {
     return value;
 }
 
-// env checking file
 export const cfg = {
     port: Number(process.env.port ?? 4000),
-    mongoUri: need("MONGO_URI")
+    mongoUri: need("MONGO_URI"),
+      prod: process.env.NODE_ENV === "production",
+
+      apiBaseUrl: process.env.API_BASE_URL ?? "http://localhost:4000",
+  clientOrigin: process.env.CLIENT_ORIGIN ?? "http://localhost:5173",
+  google: { clientId: need("GOOGLE_CLIENT_ID"), clientSecret: need("GOOGLE_CLIENT_SECRET") },
 };
