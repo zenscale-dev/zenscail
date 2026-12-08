@@ -12,6 +12,8 @@ export const cfg = {
     port: Number(process.env.port ?? 4000),
     mongoUri: need("MONGO_URI"),
       prod: process.env.NODE_ENV === "production",
+        jwtSecret: need("JWT_SECRET"),
+
 
       apiBaseUrl: process.env.API_BASE_URL ?? "http://localhost:4000",
   clientOrigin: process.env.CLIENT_ORIGIN ?? "http://localhost:5173",

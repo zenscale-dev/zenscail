@@ -7,4 +7,5 @@ export interface SocialProfile {
   avatarUrl?: string;
 }
 
+// An error whose message is safe to show to the user.
 export class OAuthError extends Error {}

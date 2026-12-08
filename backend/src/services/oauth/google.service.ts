@@ -8,7 +8,8 @@ export function googleAuthUrl(state: string): string {
     client_id: cfg.google.clientId,
     redirect_uri: redirectUri,
     response_type: "code",
-    scope: "openid email profile",
+    scope: "openid email profile", // identity only; Gmail/Calendar is a separate consent later
+    state,
     prompt: "select_account",
   });
   return `https://accounts.google.com/o/oauth2/v2/auth?${params}`;
@@ -39,7 +40,7 @@ export async function googleProfile(code: string): Promise<SocialProfile> {
 
   return {
     provider: "google",
-    providerId: info.sub,
+    providerId: info.sub, // permanent id; emails can change
     email: info.email.toLowerCase(),
     emailVerified: info.email_verified === true,
     name: info.name,
