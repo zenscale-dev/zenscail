@@ -275,7 +275,7 @@ Unit tests will cover the tool-call schemas, payload-hash binding, retries, encr
 
 ## Contributing
 
-Work happens on branches cut from `develop`, such as `shashank/frontend`. Pull requests target `develop`, and `develop` reaches `main` through a pull request of its own. The repository lead [shash-hq](https://github.com/shash-hq) reviews and merges every pull request. Keep secrets out of commits; `.env` files are git-ignored.
+Work happens on branches cut from `develop`, such as `shashank/frontend`. Pull requests target `develop`, and `develop` reaches `main` through a pull request of its own. The repository and team lead [shash-hq](https://github.com/shash-hq) reviews and merges every pull request. Keep secrets out of commits; `.env` files are git-ignored.
 
 ## Team
 
